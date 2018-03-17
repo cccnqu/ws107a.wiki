@@ -6,3 +6,5 @@
 * [Firebase](Firebase)
 * [Axios](Axios)
 * [Vue.js](VueJs)
+* [雲端主機](Host)
+
