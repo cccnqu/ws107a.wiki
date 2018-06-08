@@ -1,1 +1,7 @@
-Welcome to the ws107a wiki!
+# 網站設計進階 - 陳鍾誠 (金門大學資訊工程系 107 學年上學期課程)
+
+本課程將以 Go 語言設計 Server 端，HTML/CSS/JavaScript 設計瀏覽器端。
+
+* Go 的教材 
+  * 電子書 -- https://github.com/astaxie/build-web-application-with-golang/blob/master/zh/preface.md
+  * 紙本 -- 精通 Go 程式設計
