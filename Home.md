@@ -5,3 +5,4 @@
 * Go 的教材 
   * 電子書 -- https://github.com/astaxie/build-web-application-with-golang/blob/master/zh/preface.md
   * 紙本 -- 精通 Go 程式設計
+  * A Tour of Go -- https://tour.golang.org/welcome/1
