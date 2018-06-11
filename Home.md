@@ -7,3 +7,5 @@
   * 進階: 電子書 -- https://github.com/astaxie/build-web-application-with-golang/blob/master/zh/preface.md
   * 進階: 紙本 -- 精通 Go 程式設計 (程式碼: https://github.com/adonovan/gopl.io/)
   * 精通 Go 程式設計 的中文電子版 -- https://wizardforcel.gitbooks.io/gopl-zh/content/
+  * 《深入解析Go》 -- https://tiancaiamao.gitbooks.io/go-internals/content/zh/
+
