@@ -2,6 +2,10 @@
 
 金門大學資訊工程系 107 學年上學期課程
 
+教材： https://mdbookspace.com/view/ccc/js1.md
+
+
+<!--
 本課程將以 Go 語言設計 Server 端，HTML/CSS/JavaScript 設計瀏覽器端。
 
 * Go 的教材 
@@ -15,3 +19,4 @@
   * https://golang.org/doc/code.html
 
 
+-->
